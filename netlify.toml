@@ -1,0 +1,5 @@
+# Static site: plain HTML/CSS/JS with no build step or dependencies.
+# The site lives in netlify-site/, which also holds its _headers and _redirects files.
+[build]
+  publish = "netlify-site"
+  command = ""
